@@ -1,0 +1,7 @@
+Extraits des sorties communiquées par Donald sur le projet initial tp-php.
+Bind mount : /Users/user/docker-tp-php → /var/www/html
+Compose 1.0.0 : tp-php-web-1, mon-app-php:1.0.0, healthy, port 8080
+{"status":"ok","time":"2026-12-27T00:51:47+00:00"}
+Compose 1.1.0 : tp-php-web-1, mon-app-php:1.1.0, healthy, port 8080
+{"status":"ok","time":"2026-12-27T00:53:26+00:00"}
+Les résultats de la variante enrichie sont à produire avec demonstration.sh.
